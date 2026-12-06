@@ -71,10 +71,21 @@ The workflow commits updated scan artifacts back to `main`.
 | `scan_history.json` | Historical scan/change record |
 | `.github/workflows/scan.yml` | Two-hour GitHub Actions schedule |
 
+## Development and tests
+
+Install the pinned-minimum runtime dependencies and run the automated unit tests before scanning:
+
+```bash
+pip install -r requirements.txt
+python -m unittest discover -s tests -v
+```
+
+The tests cover normalization, signal extraction, eligibility decisions, and error classification. They use fixed local examples and do not make network requests.
+
 ## Manual run
 
 ```bash
-pip install requests beautifulsoup4 lxml
+pip install -r requirements.txt
 python inventory_audit.py
 python scanner.py
 python external_scanner.py
