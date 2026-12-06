@@ -170,6 +170,7 @@ def scan_property(session, item):
     for field in ("availability_url", "floor_plans_url", "leasing_url"):
         if item.get(field): urls.append(item[field])
     all_signals = {"availability_signals": [], "waitlist_signals": [], "bedroom_types": [], "rents": [], "sqft": [], "features": [], "program_signals": []}
+    page_errors = []
     try:
         first_url, soup, _ = fetch_page(session, urls[0])
         urls = list(dict.fromkeys([first_url] + urls[1:] + discover_links(first_url, soup)))[:MAX_PAGES_PER_PROPERTY]
@@ -182,9 +183,15 @@ def scan_property(session, item):
                 for key in all_signals: all_signals[key].extend(signals[key])
                 time.sleep(POLITE_DELAY_SECONDS)
             except Exception as exc:
-                result["details"].setdefault("page_errors", []).append({"url": url, "error": str(exc)})
+                page_errors.append({"url": url, "error": str(exc)[:300]})
         for key in all_signals: all_signals[key] = sorted(set(all_signals[key]))
         result["details"] = all_signals
+        if page_errors:
+            result["details"]["page_errors"] = page_errors
+        if not result["pages_checked"]:
+            result["status"] = "error"
+            result["error"] = "No pages could be checked successfully."
+            return result
         result["min_rent"] = min(all_signals["rents"]) if all_signals["rents"] else None
         result["max_rent"] = max(all_signals["rents"]) if all_signals["rents"] else None
         result["min_sqft"] = min(all_signals["sqft"]) if all_signals["sqft"] else None
