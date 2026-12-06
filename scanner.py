@@ -101,7 +101,7 @@ def extract_signals(text):
     waitlist = [p for p in WAITLIST_PATTERNS if re.search(p, lowered)]
     bedrooms = [name for name, patterns in BEDROOM_PATTERNS.items() if any(re.search(p, lowered) for p in patterns)]
     rents = extract_numbers(r"\$\s*([0-9][0-9,]{2,5})(?:\s*(?:/|per)\s*month|\s*monthly)?", text)
-    sqft = extract_numbers(r"([0-9]{3,4})\s*(?:sq\.?\s*ft\.?|square\s+feet)", text)
+    sqft = extract_numbers(r"((?:[0-9]{1,2},)?[0-9]{3,4})\s*(?:sq\.?\s*ft\.?|square\s+feet)", text)
     den_features = sorted({p.strip("\\b") for p in DEN_PATTERNS if re.search(p, lowered)})
     programs = [name for name, pattern in PROGRAM_TERMS.items() if re.search(pattern, lowered)]
     return {"availability_signals": available, "waitlist_signals": waitlist, "bedroom_types": bedrooms, "rents": rents, "sqft": sqft, "features": den_features, "program_signals": programs}
