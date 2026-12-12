@@ -101,7 +101,7 @@ def extract_signals(text):
     waitlist = [p for p in WAITLIST_PATTERNS if re.search(p, lowered)]
     bedrooms = [name for name, patterns in BEDROOM_PATTERNS.items() if any(re.search(p, lowered) for p in patterns)]
     rents = extract_numbers(r"\$\s*([0-9][0-9,]{2,5})(?:\s*(?:/|per)\s*month|\s*monthly)?", text)
-    sqft = extract_numbers(r"([0-9]{3,4})\s*(?:sq\.?\s*ft\.?|square\s+feet)", text)
+    sqft = extract_numbers(r"((?:[0-9]{1,2},)?[0-9]{3,4})\s*(?:sq\.?\s*ft\.?|square\s+feet)", text)
     den_features = sorted({p.strip("\\b") for p in DEN_PATTERNS if re.search(p, lowered)})
     programs = [name for name, pattern in PROGRAM_TERMS.items() if re.search(pattern, lowered)]
     return {"availability_signals": available, "waitlist_signals": waitlist, "bedroom_types": bedrooms, "rents": rents, "sqft": sqft, "features": den_features, "program_signals": programs}
@@ -170,6 +170,7 @@ def scan_property(session, item):
     for field in ("availability_url", "floor_plans_url", "leasing_url"):
         if item.get(field): urls.append(item[field])
     all_signals = {"availability_signals": [], "waitlist_signals": [], "bedroom_types": [], "rents": [], "sqft": [], "features": [], "program_signals": []}
+    page_errors = []
     try:
         first_url, soup, _ = fetch_page(session, urls[0])
         urls = list(dict.fromkeys([first_url] + urls[1:] + discover_links(first_url, soup)))[:MAX_PAGES_PER_PROPERTY]
@@ -182,9 +183,15 @@ def scan_property(session, item):
                 for key in all_signals: all_signals[key].extend(signals[key])
                 time.sleep(POLITE_DELAY_SECONDS)
             except Exception as exc:
-                result["details"].setdefault("page_errors", []).append({"url": url, "error": str(exc)})
+                page_errors.append({"url": url, "error": str(exc)[:300]})
         for key in all_signals: all_signals[key] = sorted(set(all_signals[key]))
         result["details"] = all_signals
+        if page_errors:
+            result["details"]["page_errors"] = page_errors
+        if not result["pages_checked"]:
+            result["status"] = "error"
+            result["error"] = "No pages could be checked successfully."
+            return result
         result["min_rent"] = min(all_signals["rents"]) if all_signals["rents"] else None
         result["max_rent"] = max(all_signals["rents"]) if all_signals["rents"] else None
         result["min_sqft"] = min(all_signals["sqft"]) if all_signals["sqft"] else None
