@@ -56,6 +56,12 @@ The workflow runs every 2 hours, can be manually dispatched, and also runs when 
 
 The workflow commits updated scan artifacts back to `main`.
 
+## License and third-party material
+
+Unless otherwise noted, the original source code and documentation in this repository are licensed under the [MIT License](LICENSE). See the `LICENSE` file for the full terms.
+
+Property names, trademarks, listing content, linked websites, and other third-party materials or data remain subject to their respective owners’ rights and applicable terms. Their inclusion in this repository does not grant additional rights or permissions. Scanner results are provided for research and monitoring and should be verified against the original source.
+
 ## Files
 
 | File | Purpose |
