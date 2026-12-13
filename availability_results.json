@@ -6,7 +6,7 @@
     "eligibility": "review",
     "exclude_reason": null,
     "pages_checked": [],
-    "checked_at": "2026-12-12T21:13:43.618235+00:00",
+    "checked_at": "2026-12-13T09:21:13.707639+00:00",
     "status": "error",
     "details": {
       "rents": []
@@ -33,7 +33,7 @@
       "https://www.alley111.com/contact-us",
       "https://www.alley111.com/floor-plans?bedroom=studio"
     ],
-    "checked_at": "2026-12-12T21:13:43.803538+00:00",
+    "checked_at": "2026-12-13T09:21:13.914036+00:00",
     "status": "unknown",
     "details": {
       "availability_signals": [
@@ -77,7 +77,7 @@
       "https://www.amli.com/apartments/seattle/bellevue-apartments/amli-bellevue-park/location",
       "https://www.amli.com/apartments/seattle/bellevue-apartments/amli-bellevue-park/contact"
     ],
-    "checked_at": "2026-12-12T21:13:49.169293+00:00",
+    "checked_at": "2026-12-13T09:21:20.064975+00:00",
     "status": "unknown",
     "details": {
       "availability_signals": [
@@ -141,7 +141,7 @@
       "https://www.amli.com/apartments/seattle/bellevue-apartments/amli-spring-district/location",
       "https://www.amli.com/apartments/seattle/bellevue-apartments/amli-spring-district/contact"
     ],
-    "checked_at": "2026-12-12T21:13:59.200589+00:00",
+    "checked_at": "2026-12-13T09:21:27.952532+00:00",
     "status": "unknown",
     "details": {
       "availability_signals": [
@@ -202,7 +202,7 @@
       "https://www.avaloncommunities.com/about-us/",
       "https://www.avaloncommunities.com/about-us/esg/"
     ],
-    "checked_at": "2026-12-12T21:14:06.389848+00:00",
+    "checked_at": "2026-12-13T09:21:35.711667+00:00",
     "status": "unknown",
     "details": {
       "availability_signals": [],
@@ -217,18 +217,18 @@
         2065.0,
         2130.0,
         2135.0,
-        2477.0,
         2550.0,
         2647.0,
-        3177.0,
+        2667.0,
+        3183.0,
         3230.0,
-        3247.0,
+        3253.0,
         3392.0,
-        3727.0,
-        3807.0,
-        3912.0,
+        3815.0,
+        3917.0,
+        3919.0,
         4885.0,
-        4930.0,
+        4940.0,
         6535.0
       ],
       "sqft": [
@@ -261,14 +261,26 @@
     "eligibility": "review",
     "exclude_reason": null,
     "pages_checked": [
-      "https://bellevue10.com/"
+      "https://bellevue10.com/",
+      "https://bellevue10.com/availability/",
+      "https://bellevue10.com/apartments/",
+      "https://bellevue10.com/apply-now"
     ],
-    "checked_at": "2026-12-12T21:14:13.933400+00:00",
+    "checked_at": "2026-12-13T09:21:42.971529+00:00",
     "status": "unknown",
     "details": {
-      "availability_signals": [],
+      "availability_signals": [
+        "apply\\s+now",
+        "open\\s+for\\s+leasing",
+        "schedule\\s+a\\s+tour"
+      ],
       "waitlist_signals": [],
-      "bedroom_types": [],
+      "bedroom_types": [
+        "1br",
+        "2br",
+        "3br",
+        "studio"
+      ],
       "rents": [],
       "sqft": [],
       "features": [],
@@ -279,7 +291,7 @@
     "max_rent": null,
     "min_sqft": null,
     "max_sqft": null,
-    "three_bedroom": false,
+    "three_bedroom": true,
     "den_flex": false,
     "budget_flag": false,
     "quality_control": {
@@ -296,7 +308,7 @@
     "pages_checked": [
       "https://sites.google.com/view/bellevueheights/home"
     ],
-    "checked_at": "2026-12-12T21:14:15.182644+00:00",
+    "checked_at": "2026-12-13T09:21:47.662980+00:00",
     "status": "unknown",
     "details": {
       "availability_signals": [],
@@ -335,7 +347,7 @@
     "eligibility": "review",
     "exclude_reason": null,
     "pages_checked": [],
-    "checked_at": "2026-12-12T21:14:16.555023+00:00",
+    "checked_at": "2026-12-13T09:21:49.591172+00:00",
     "status": "error",
     "details": {
       "rents": []
@@ -362,7 +374,7 @@
       "https://www.bellevueridgeapts.com/apartments/wa/bellevue/amenities",
       "https://www.bellevueridgeapts.com/apartments/wa/bellevue/pet-friendly"
     ],
-    "checked_at": "2026-12-12T21:14:16.654374+00:00",
+    "checked_at": "2026-12-13T09:21:49.728042+00:00",
     "status": "unknown",
     "details": {
       "availability_signals": [],
@@ -401,7 +413,7 @@
       "https://www.borgatabellevue.com/availability",
       "https://www.borgatabellevue.com/#1701050675"
     ],
-    "checked_at": "2026-12-12T21:14:22.019395+00:00",
+    "checked_at": "2026-12-13T09:21:55.502992+00:00",
     "status": "unknown",
     "details": {
       "availability_signals": [
@@ -439,7 +451,7 @@
     "eligibility": "review",
     "exclude_reason": null,
     "pages_checked": [],
-    "checked_at": "2026-12-12T21:14:25.323086+00:00",
+    "checked_at": "2026-12-13T09:21:59.028253+00:00",
     "status": "error",
     "details": {
       "rents": []
@@ -466,7 +478,7 @@
       "https://www.udr.com/leaseoll/floorplan/?pid=140",
       "https://www.udr.com/seattle-apartments/bellevue/brio/schedule-tour/"
     ],
-    "checked_at": "2026-12-12T21:14:25.557173+00:00",
+    "checked_at": "2026-12-13T09:21:59.649946+00:00",
     "status": "unknown",
     "details": {
       "availability_signals": [
@@ -522,7 +534,7 @@
       "https://www.camdenliving.com/blog/discover-houstons-new-camden-park",
       "https://www.camdenliving.com/blog/workforce-dwelling-units-at-camden-blakeney"
     ],
-    "checked_at": "2026-12-12T21:14:33.645148+00:00",
+    "checked_at": "2026-12-13T09:22:07.056228+00:00",
     "status": "unknown",
     "details": {
       "availability_signals": [
@@ -566,7 +578,7 @@
     "eligibility": "review",
     "exclude_reason": null,
     "pages_checked": [],
-    "checked_at": "2026-12-12T21:14:39.595917+00:00",
+    "checked_at": "2026-12-13T09:22:14.279530+00:00",
     "status": "error",
     "details": {
       "rents": []
@@ -587,7 +599,7 @@
     "eligibility": "review",
     "exclude_reason": null,
     "pages_checked": [],
-    "checked_at": "2026-12-12T21:14:39.629584+00:00",
+    "checked_at": "2026-12-13T09:22:14.314982+00:00",
     "status": "error",
     "details": {
       "rents": []
@@ -612,7 +624,7 @@
       "https://www.livestokely.com/community",
       "https://www.livestokely.com/floorplans"
     ],
-    "checked_at": "2026-12-12T21:14:39.884692+00:00",
+    "checked_at": "2026-12-13T09:22:14.713972+00:00",
     "status": "unknown",
     "details": {
       "availability_signals": [
@@ -668,7 +680,7 @@
       "https://www.cityscapebellevue.com/#Floorplans",
       "https://www.cityscapebellevue.com/availability"
     ],
-    "checked_at": "2026-12-12T21:14:46.825904+00:00",
+    "checked_at": "2026-12-13T09:22:21.348205+00:00",
     "status": "unknown",
     "details": {
       "availability_signals": [
@@ -722,7 +734,7 @@
     "eligibility": "review",
     "exclude_reason": null,
     "pages_checked": [],
-    "checked_at": "2026-12-12T21:14:50.140807+00:00",
+    "checked_at": "2026-12-13T09:22:25.030639+00:00",
     "status": "error",
     "details": {
       "rents": []
@@ -743,7 +755,7 @@
     "eligibility": "review",
     "exclude_reason": null,
     "pages_checked": [],
-    "checked_at": "2026-12-12T21:14:50.245193+00:00",
+    "checked_at": "2026-12-13T09:22:25.243260+00:00",
     "status": "error",
     "details": {
       "rents": []
@@ -764,7 +776,7 @@
     "eligibility": "review",
     "exclude_reason": null,
     "pages_checked": [],
-    "checked_at": "2026-12-12T21:14:50.260622+00:00",
+    "checked_at": "2026-12-13T09:22:25.289984+00:00",
     "status": "error",
     "details": {
       "rents": []
@@ -785,7 +797,7 @@
     "eligibility": "review",
     "exclude_reason": null,
     "pages_checked": [],
-    "checked_at": "2026-12-12T21:14:50.304809+00:00",
+    "checked_at": "2026-12-13T09:22:25.333291+00:00",
     "status": "error",
     "details": {
       "rents": []
@@ -808,7 +820,7 @@
     "pages_checked": [
       "https://www.bellevuedowntown.com/go/the-carlyle-condominiums"
     ],
-    "checked_at": "2026-12-12T21:14:50.441462+00:00",
+    "checked_at": "2026-12-13T09:22:25.609050+00:00",
     "status": "unknown",
     "details": {
       "availability_signals": [],
@@ -839,27 +851,127 @@
     "eligibility": "review",
     "exclude_reason": null,
     "pages_checked": [
-      "https://hydesquare.com/"
+      "https://hydesquare.com/",
+      "https://hydesquare.com/floorplans/unit-aa104889d7c4f3077be542f42563d212/",
+      "https://hydesquare.com/floorplans/unit-73acc69bac78966ac9c7352ebb5bc074/",
+      "https://hydesquare.com/floorplans/"
     ],
-    "checked_at": "2026-12-12T21:14:51.661711+00:00",
+    "checked_at": "2026-12-13T09:22:27.150025+00:00",
     "status": "unknown",
     "details": {
-      "availability_signals": [],
+      "availability_signals": [
+        "available\\s+now"
+      ],
       "waitlist_signals": [],
-      "bedroom_types": [],
-      "rents": [],
-      "sqft": [],
+      "bedroom_types": [
+        "1br",
+        "2br",
+        "studio"
+      ],
+      "rents": [
+        500.0,
+        1943.0,
+        1958.0,
+        1968.0,
+        1983.0,
+        1993.0,
+        2008.0,
+        2033.0,
+        2048.0,
+        2113.0,
+        2128.0,
+        2133.0,
+        2138.0,
+        2143.0,
+        2148.0,
+        2153.0,
+        2158.0,
+        2183.0,
+        2198.0,
+        2357.0,
+        2372.0,
+        2408.0,
+        2410.0,
+        2423.0,
+        2425.0,
+        2442.0,
+        2457.0,
+        2458.0,
+        2473.0,
+        2482.0,
+        2497.0,
+        2500.0,
+        2515.0,
+        2590.0,
+        2605.0,
+        2640.0,
+        2650.0,
+        2655.0,
+        2665.0,
+        3289.0,
+        3304.0,
+        3381.0,
+        3396.0,
+        3411.0,
+        3434.0,
+        3449.0,
+        3462.0,
+        3477.0,
+        3482.0,
+        3497.0,
+        3555.0,
+        3570.0,
+        3591.0,
+        3604.0,
+        3606.0,
+        3619.0,
+        3652.0,
+        3667.0
+      ],
+      "sqft": [
+        495.0,
+        539.0,
+        550.0,
+        557.0,
+        580.0,
+        582.0,
+        591.0,
+        640.0,
+        696.0,
+        709.0,
+        725.0,
+        754.0,
+        766.0,
+        825.0,
+        847.0,
+        951.0,
+        966.0,
+        994.0,
+        1017.0,
+        1028.0,
+        1037.0,
+        1044.0,
+        1046.0,
+        1049.0,
+        1054.0,
+        1096.0,
+        1098.0,
+        1101.0,
+        1122.0
+      ],
       "features": [],
-      "program_signals": []
+      "program_signals": [
+        "arch"
+      ]
     },
     "error": null,
-    "min_rent": null,
-    "max_rent": null,
-    "min_sqft": null,
-    "max_sqft": null,
+    "min_rent": 500.0,
+    "max_rent": 3667.0,
+    "min_sqft": 495.0,
+    "max_sqft": 1122.0,
     "three_bedroom": false,
     "den_flex": false,
-    "budget_flag": false,
+    "budget_flag": true,
     "quality_control": {
       "rent_filter": "plausible_monthly_rent_range",
       "availability_filter": "strong_current_availability_signal_required"
@@ -872,7 +984,7 @@
     "eligibility": "review",
     "exclude_reason": null,
     "pages_checked": [],
-    "checked_at": "2026-12-12T21:14:52.974687+00:00",
+    "checked_at": "2026-12-13T09:22:33.136846+00:00",
     "status": "error",
     "details": {
       "rents": []
@@ -893,7 +1005,7 @@
     "eligibility": "review",
     "exclude_reason": null,
     "pages_checked": [],
-    "checked_at": "2026-12-12T21:14:53.011220+00:00",
+    "checked_at": "2026-12-13T09:22:33.180871+00:00",
     "status": "error",
     "details": {
       "rents": []
@@ -914,7 +1026,7 @@
     "eligibility": "review",
     "exclude_reason": null,
     "pages_checked": [],
-    "checked_at": "2026-12-12T21:14:53.223122+00:00",
+    "checked_at": "2026-12-13T09:22:33.394588+00:00",
     "status": "error",
     "details": {
       "rents": []
@@ -938,7 +1050,7 @@
       "https://www.milanoapts.com/",
       "https://www.milanoapts.com/milano-apartments"
     ],
-    "checked_at": "2026-12-12T21:14:53.381339+00:00",
+    "checked_at": "2026-12-13T09:22:33.716794+00:00",
     "status": "unknown",
     "details": {
       "availability_signals": [
@@ -977,7 +1089,7 @@
     "eligibility": "review",
     "exclude_reason": null,
     "pages_checked": [],
-    "checked_at": "2026-12-12T21:14:55.608073+00:00",
+    "checked_at": "2026-12-13T09:22:36.123220+00:00",
     "status": "error",
     "details": {
       "rents": []
@@ -998,7 +1110,7 @@
     "eligibility": "review",
     "exclude_reason": null,
     "pages_checked": [],
-    "checked_at": "2026-12-12T21:14:55.644831+00:00",
+    "checked_at": "2026-12-13T09:22:36.218921+00:00",
     "status": "error",
     "details": {
       "rents": []
@@ -1019,7 +1131,7 @@
     "eligibility": "review",
     "exclude_reason": null,
     "pages_checked": [],
-    "checked_at": "2026-12-12T21:14:55.678937+00:00",
+    "checked_at": "2026-12-13T09:22:36.263657+00:00",
     "status": "error",
     "details": {
       "rents": []
@@ -1043,7 +1155,7 @@
       "https://www.park88.com/",
       "https://www.park88.com/availability"
     ],
-    "checked_at": "2026-12-12T21:14:55.755994+00:00",
+    "checked_at": "2026-12-13T09:22:36.517620+00:00",
     "status": "unknown",
     "details": {
       "availability_signals": [
@@ -1086,7 +1198,7 @@
       "https://www.rentparkbellevue.com/",
       "https://www.rentparkbellevue.com/floor-plans"
     ],
-    "checked_at": "2026-12-12T21:14:58.179162+00:00",
+    "checked_at": "2026-12-13T09:22:39.548728+00:00",
     "status": "unknown",
     "details": {
       "availability_signals": [
@@ -1130,7 +1242,7 @@
     "eligibility": "review",
     "exclude_reason": null,
     "pages_checked": [],
-    "checked_at": "2026-12-12T21:15:00.403212+00:00",
+    "checked_at": "2026-12-13T09:22:42.263279+00:00",
     "status": "error",
     "details": {
       "rents": []
@@ -1156,7 +1268,7 @@
       "https://www.liveatpolarisateastgate.com/floorplans/",
       "https://www.liveatpolarisateastgate.com/sisters/"
     ],
-    "checked_at": "2026-12-12T21:15:00.453427+00:00",
+    "checked_at": "2026-12-13T09:22:42.401881+00:00",
     "status": "unknown",
     "details": {
       "availability_signals": [
@@ -1177,19 +1289,16 @@
         1340.0,
         1540.0,
         1584.0,
-        1740.0,
         2020.0,
         2250.0
       ],
       "sqft": [
         405.0,
         620.0,
-        918.0,
         1178.0,
         1340.0,
         1540.0,
         1584.0,
-        1740.0,
         2020.0,
         2250.0
       ],
@@ -1218,27 +1327,70 @@
     "eligibility": "review",
     "exclude_reason": null,
     "pages_checked": [
-      "https://www.redmondparkapts.com/"
+      "https://www.redmondparkapts.com/",
+      "https://www.redmondparkapts.com/availabilities/",
+      "https://www.redmondparkapts.com/availabilities/leasing-details/",
+      "https://www.redmondparkapts.com/floor-plans/",
+      "https://www.redmondparkapts.com/floor-plans/site-plan/"
     ],
-    "checked_at": "2026-12-12T21:15:05.915592+00:00",
+    "checked_at": "2026-12-13T09:22:47.472965+00:00",
     "status": "unknown",
     "details": {
-      "availability_signals": [],
+      "availability_signals": [
+        "available\\s+now",
+        "check\\s+availability",
+        "schedule\\s+a\\s+tour",
+        "units?\\s+available"
+      ],
       "waitlist_signals": [],
-      "bedroom_types": [],
-      "rents": [],
-      "sqft": [],
-      "features": [],
-      "program_signals": []
+      "bedroom_types": [
+        "1br",
+        "2br",
+        "3br"
+      ],
+      "rents": [
+        500.0,
+        1000.0,
+        2195.0,
+        2295.0,
+        2545.0,
+        2595.0,
+        2695.0,
+        2795.0,
+        2959.0,
+        3288.0
+      ],
+      "sqft": [
+        644.0,
+        843.0,
+        873.0,
+        912.0,
+        925.0,
+        950.0,
+        1025.0,
+        1057.0,
+        1089.0,
+        1100.0,
+        1194.0,
+        1200.0,
+        1205.0
+      ],
+      "features": [
+        "townhome",
+        "townhouse"
+      ],
+      "program_signals": [
+        "arch"
+      ]
     },
     "error": null,
-    "min_rent": null,
-    "max_rent": null,
-    "min_sqft": null,
-    "max_sqft": null,
-    "three_bedroom": false,
-    "den_flex": false,
-    "budget_flag": false,
+    "min_rent": 500.0,
+    "max_rent": 3288.0,
+    "min_sqft": 644.0,
+    "max_sqft": 1205.0,
+    "three_bedroom": true,
+    "den_flex": true,
+    "budget_flag": true,
     "quality_control": {
       "rent_filter": "plausible_monthly_rent_range",
       "availability_filter": "strong_current_availability_signal_required"
@@ -1251,7 +1403,7 @@
     "eligibility": "review",
     "exclude_reason": null,
     "pages_checked": [],
-    "checked_at": "2026-12-12T21:15:07.488937+00:00",
+    "checked_at": "2026-12-13T09:23:02.022429+00:00",
     "status": "error",
     "details": {
       "rents": []
@@ -1272,7 +1424,7 @@
     "eligibility": "review",
     "exclude_reason": null,
     "pages_checked": [],
-    "checked_at": "2026-12-12T21:15:07.592279+00:00",
+    "checked_at": "2026-12-13T09:23:02.230495+00:00",
     "status": "error",
     "details": {
       "rents": []
@@ -1299,7 +1451,7 @@
       "https://www.livestokely.com/floorplans/#floor-3",
       "https://www.livestokely.com/floorplans/#floor-4"
     ],
-    "checked_at": "2026-12-12T21:15:07.880767+00:00",
+    "checked_at": "2026-12-13T09:23:02.983318+00:00",
     "status": "unknown",
     "details": {
       "availability_signals": [
@@ -1357,7 +1509,7 @@
       "https://www.livesummitredmond.com/apartments/wa/redmond/virtual-tour",
       "https://www.livesummitredmond.com/apartments/wa/redmond/amenities"
     ],
-    "checked_at": "2026-12-12T21:15:22.961354+00:00",
+    "checked_at": "2026-12-13T09:23:18.027437+00:00",
     "status": "unknown",
     "details": {
       "availability_signals": [
@@ -1399,7 +1551,7 @@
       "https://www.udr.com/leaseoll/floorplan/?pid=35370",
       "https://www.udr.com/seattle-apartments/bellevue/ten20/schedule-tour/"
     ],
-    "checked_at": "2026-12-12T21:15:28.393620+00:00",
+    "checked_at": "2026-12-13T09:23:23.810051+00:00",
     "status": "unknown",
     "details": {
       "availability_signals": [
@@ -1447,7 +1599,7 @@
       "https://www.udr.com/seattle-apartments/bellevue/ashton-bellevue/faq/qualification-requirements/",
       "https://www.udr.com/leaseoll/floorplan/?pid=35369"
     ],
-    "checked_at": "2026-12-12T21:15:35.247178+00:00",
+    "checked_at": "2026-12-13T09:23:33.117353+00:00",
     "status": "unknown",
     "details": {
       "availability_signals": [
@@ -1497,7 +1649,7 @@
     "eligibility": "review",
     "exclude_reason": null,
     "pages_checked": [],
-    "checked_at": "2026-12-12T21:15:42.167810+00:00",
+    "checked_at": "2026-12-13T09:23:43.406459+00:00",
     "status": "error",
     "details": {
       "rents": []
@@ -1521,7 +1673,7 @@
       "https://www.themeydenbellevue.com/floor-plans/",
       "https://www.themeydenbellevue.com/floor-plans/"
     ],
-    "checked_at": "2026-12-12T21:15:42.221162+00:00",
+    "checked_at": "2026-12-13T09:23:43.461392+00:00",
     "status": "unknown",
     "details": {
       "availability_signals": [
@@ -1560,7 +1712,7 @@
     "pages_checked": [
       "https://www.rentparkbellevue.com/floor-plans"
     ],
-    "checked_at": "2026-12-12T21:15:44.540970+00:00",
+    "checked_at": "2026-12-13T09:23:45.908296+00:00",
     "status": "unknown",
     "details": {
       "availability_signals": [
@@ -1598,7 +1750,7 @@
     "eligibility": "review",
     "exclude_reason": null,
     "pages_checked": [],
-    "checked_at": "2026-12-12T21:15:45.703080+00:00",
+    "checked_at": "2026-12-13T09:23:47.308920+00:00",
     "status": "error",
     "details": {
       "rents": []
@@ -1619,7 +1771,7 @@
     "eligibility": "review",
     "exclude_reason": null,
     "pages_checked": [],
-    "checked_at": "2026-12-12T21:15:45.894962+00:00",
+    "checked_at": "2026-12-13T09:23:47.586040+00:00",
     "status": "error",
     "details": {
       "rents": []
@@ -1643,7 +1795,7 @@
       "https://www.hollandresidential.com/wa/bellevue/vicino",
       "https://www.hollandresidential.com/equal-housing-opportunity"
     ],
-    "checked_at": "2026-12-12T21:15:45.930602+00:00",
+    "checked_at": "2026-12-13T09:23:47.660622+00:00",
     "status": "unknown",
     "details": {
       "availability_signals": [
@@ -1681,7 +1833,7 @@
     "eligibility": "review",
     "exclude_reason": null,
     "pages_checked": [],
-    "checked_at": "2026-12-12T21:15:50.119994+00:00",
+    "checked_at": "2026-12-13T09:23:51.604759+00:00",
     "status": "error",
     "details": {
       "rents": []
@@ -1702,7 +1854,7 @@
     "eligibility": "review",
     "exclude_reason": null,
     "pages_checked": [],
-    "checked_at": "2026-12-12T21:15:50.326053+00:00",
+    "checked_at": "2026-12-13T09:23:51.925435+00:00",
     "status": "error",
     "details": {
       "rents": []
@@ -1723,7 +1875,7 @@
     "eligibility": "review",
     "exclude_reason": null,
     "pages_checked": [],
-    "checked_at": "2026-12-12T21:15:50.403242+00:00",
+    "checked_at": "2026-12-13T09:23:52.055405+00:00",
     "status": "error",
     "details": {
       "rents": []
@@ -1750,7 +1902,7 @@
       "https://www.archhousing.org/upcomingunitsunderconstruction",
       "https://www.archhousing.org/apply-to-homebuying-process"
     ],
-    "checked_at": "2026-12-12T21:15:50.413078+00:00",
+    "checked_at": "2026-12-13T09:23:52.094070+00:00",
     "status": "unknown",
     "details": {
       "availability_signals": [
@@ -1801,7 +1953,7 @@
       "https://kirklandboardwalk.com/floor-plans/",
       "https://kirklandboardwalk.com/neighborhood/"
     ],
-    "checked_at": "2026-12-12T21:15:55.964428+00:00",
+    "checked_at": "2026-12-13T09:23:58.122427+00:00",
     "status": "unknown",
     "details": {
       "availability_signals": [
@@ -1859,7 +2011,7 @@
       "https://neiders.com/properties/nevada/?category=communities",
       "https://neiders.com/properties/arizona/?category=communities"
     ],
-    "checked_at": "2026-12-12T21:15:59.553011+00:00",
+    "checked_at": "2026-12-13T09:24:01.683313+00:00",
     "status": "unknown",
     "details": {
       "availability_signals": [],
@@ -2017,7 +2169,7 @@
       "https://www.liveatgrata.com/floorplans/",
       "https://www.liveatgrata.com/community_tour/"
     ],
-    "checked_at": "2026-12-12T21:16:09.948625+00:00",
+    "checked_at": "2026-12-13T09:24:10.385897+00:00",
     "status": "unknown",
     "details": {
       "availability_signals": [
@@ -2097,7 +2249,7 @@
     "eligibility": "review",
     "exclude_reason": null,
     "pages_checked": [],
-    "checked_at": "2026-12-12T21:16:15.438223+00:00",
+    "checked_at": "2026-12-13T09:24:15.657778+00:00",
     "status": "error",
     "details": {
       "rents": []
@@ -2118,7 +2270,7 @@
     "eligibility": "review",
     "exclude_reason": null,
     "pages_checked": [],
-    "checked_at": "2026-12-12T21:16:15.604312+00:00",
+    "checked_at": "2026-12-13T09:24:15.871733+00:00",
     "status": "error",
     "details": {
       "rents": []
@@ -2141,7 +2293,7 @@
     "pages_checked": [
       "https://www.windsorcommunities.com:443/properties/windsor-totem-lake/"
     ],
-    "checked_at": "2026-12-12T21:16:15.741842+00:00",
+    "checked_at": "2026-12-13T09:24:16.063708+00:00",
     "status": "unknown",
     "details": {
       "availability_signals": [],
@@ -2172,7 +2324,7 @@
     "eligibility": "review",
     "exclude_reason": null,
     "pages_checked": [],
-    "checked_at": "2026-12-12T21:16:17.254940+00:00",
+    "checked_at": "2026-12-13T09:24:18.005153+00:00",
     "status": "error",
     "details": {
       "rents": []
@@ -2193,7 +2345,7 @@
     "eligibility": "review",
     "exclude_reason": null,
     "pages_checked": [],
-    "checked_at": "2026-12-12T21:16:17.308936+00:00",
+    "checked_at": "2026-12-13T09:24:18.103644+00:00",
     "status": "error",
     "details": {
       "rents": []
@@ -2219,7 +2371,7 @@
       "https://ariaredmond.com/apartments/",
       "https://ariaredmond.com/amenities/"
     ],
-    "checked_at": "2026-12-12T21:16:17.495272+00:00",
+    "checked_at": "2026-12-13T09:24:18.403284+00:00",
     "status": "unknown",
     "details": {
       "availability_signals": [
@@ -2268,7 +2420,7 @@
       "https://www.avaloncommunities.com/about-us/",
       "https://www.avaloncommunities.com/about-us/esg/"
     ],
-    "checked_at": "2026-12-12T21:16:24.343375+00:00",
+    "checked_at": "2026-12-13T09:24:26.152921+00:00",
     "status": "unknown",
     "details": {
       "availability_signals": [],
@@ -2285,7 +2437,7 @@
         1920.0,
         1925.0,
         2020.0,
-        2875.0,
+        2880.0,
         3017.0,
         3020.0,
         3025.0,
@@ -2332,7 +2484,7 @@
       "https://www.avaloncommunities.com/about-us/",
       "https://www.avaloncommunities.com/about-us/esg/"
     ],
-    "checked_at": "2026-12-12T21:16:31.602728+00:00",
+    "checked_at": "2026-12-13T09:24:34.543498+00:00",
     "status": "unknown",
     "details": {
       "availability_signals": [],
@@ -2344,16 +2496,18 @@
         "studio"
       ],
       "rents": [
-        2180.0,
+        2186.0,
         2585.0,
         2625.0,
         2640.0,
+        2755.0,
         3190.0,
-        3467.0,
+        3473.0,
         4085.0,
-        4140.0,
-        4155.0,
+        4148.0,
+        4162.0,
         4175.0,
+        4255.0,
         4874.0
       ],
       "sqft": [
@@ -2368,7 +2522,7 @@
       "program_signals": []
     },
     "error": null,
-    "min_rent": 2180.0,
+    "min_rent": 2186.0,
     "max_rent": 4874.0,
     "min_sqft": 761.0,
     "max_sqft": 1132.0,
@@ -2387,7 +2541,7 @@
     "eligibility": "review",
     "exclude_reason": null,
     "pages_checked": [],
-    "checked_at": "2026-12-12T21:16:38.900760+00:00",
+    "checked_at": "2026-12-13T09:24:42.968831+00:00",
     "status": "error",
     "details": {
       "rents": []
@@ -2414,30 +2568,26 @@
       "https://www.avaloncommunities.com/about-us/",
       "https://www.avaloncommunities.com/about-us/esg/"
     ],
-    "checked_at": "2026-12-12T21:16:39.360816+00:00",
+    "checked_at": "2026-12-13T09:24:43.297709+00:00",
     "status": "unknown",
     "details": {
       "availability_signals": [],
       "waitlist_signals": [],
       "bedroom_types": [
         "1br",
-        "2br",
         "3br",
         "studio"
       ],
       "rents": [
         2080.0,
         2403.0,
-        2735.0,
-        3354.0,
+        3359.0,
         3653.0,
         4195.0,
-        4266.0,
         4480.0
       ],
       "sqft": [
         763.0,
-        916.0,
         1501.0
       ],
       "features": [
@@ -2470,7 +2620,7 @@
       "https://www.avignontownhomes.com/Floor-plans.aspx#main-content",
       "https://www.avignontownhomes.com/floor-plans.aspx"
     ],
-    "checked_at": "2026-12-12T21:16:46.476249+00:00",
+    "checked_at": "2026-12-13T09:24:48.896643+00:00",
     "status": "unknown",
     "details": {
       "availability_signals": [
@@ -2512,7 +2662,7 @@
     "pages_checked": [
       "https://www.blackbirdredmond.com/"
     ],
-    "checked_at": "2026-12-12T21:16:50.756174+00:00",
+    "checked_at": "2026-12-13T09:24:52.674532+00:00",
     "status": "unknown",
     "details": {
       "availability_signals": [
@@ -2552,7 +2702,7 @@
       "https://bonterraapartments.propertyware.com/owners.html",
       "https://bonterraapartments.propertyware.com/rentals.html"
     ],
-    "checked_at": "2026-12-12T21:16:51.952199+00:00",
+    "checked_at": "2026-12-13T09:24:53.995955+00:00",
     "status": "unknown",
     "details": {
       "availability_signals": [
@@ -2591,7 +2741,7 @@
       "https://www.camdenliving.com/blog/discover-houstons-new-camden-park",
       "https://www.camdenliving.com/blog/workforce-dwelling-units-at-camden-blakeney"
     ],
-    "checked_at": "2026-12-12T21:16:57.897020+00:00",
+    "checked_at": "2026-12-13T09:24:59.771714+00:00",
     "status": "unknown",
     "details": {
       "availability_signals": [
@@ -2635,7 +2785,7 @@
     "eligibility": "review",
     "exclude_reason": null,
     "pages_checked": [],
-    "checked_at": "2026-12-12T21:17:03.732383+00:00",
+    "checked_at": "2026-12-13T09:25:06.270512+00:00",
     "status": "error",
     "details": {
       "rents": []
@@ -2656,7 +2806,7 @@
     "eligibility": "review",
     "exclude_reason": null,
     "pages_checked": [],
-    "checked_at": "2026-12-12T21:17:03.781229+00:00",
+    "checked_at": "2026-12-13T09:25:06.303161+00:00",
     "status": "error",
     "details": {
       "rents": []
@@ -2677,24 +2827,50 @@
     "eligibility": "review",
     "exclude_reason": null,
     "pages_checked": [
-      "https://www.thecore83.com/"
+      "https://www.thecore83.com/",
+      "https://www.thecore83.com/floor-plans/",
+      "https://www.thecore83.com/#availability",
+      "https://www.thecore83.com/floor-plans/open-1x1/",
+      "https://www.thecore83.com/floor-plans/1x1/"
     ],
-    "checked_at": "2026-12-12T21:17:03.826732+00:00",
+    "checked_at": "2026-12-13T09:25:06.336375+00:00",
     "status": "unknown",
     "details": {
-      "availability_signals": [],
+      "availability_signals": [
+        "apply\\s+now",
+        "schedule\\s+a\\s+tour"
+      ],
       "waitlist_signals": [],
-      "bedroom_types": [],
+      "bedroom_types": [
+        "1br",
+        "2br",
+        "studio"
+      ],
       "rents": [],
-      "sqft": [],
+      "sqft": [
+        417.0,
+        512.0,
+        514.0,
+        515.0,
+        576.0,
+        583.0,
+        586.0,
+        689.0,
+        708.0,
+        748.0,
+        751.0,
+        766.0,
+        791.0,
+        1323.0
+      ],
       "features": [],
       "program_signals": []
     },
     "error": null,
     "min_rent": null,
     "max_rent": null,
-    "min_sqft": null,
-    "max_sqft": null,
+    "min_sqft": 417.0,
+    "max_sqft": 1323.0,
     "three_bedroom": false,
     "den_flex": false,
     "budget_flag": false,
@@ -2710,7 +2886,7 @@
     "eligibility": "review",
     "exclude_reason": null,
     "pages_checked": [],
-    "checked_at": "2026-12-12T21:17:05.392013+00:00",
+    "checked_at": "2026-12-13T09:25:12.140666+00:00",
     "status": "error",
     "details": {
       "rents": []
@@ -2731,7 +2907,7 @@
     "eligibility": "review",
     "exclude_reason": null,
     "pages_checked": [],
-    "checked_at": "2026-12-12T21:17:05.541325+00:00",
+    "checked_at": "2026-12-13T09:25:12.361201+00:00",
     "status": "error",
     "details": {
       "rents": []
@@ -2752,7 +2928,7 @@
     "eligibility": "review",
     "exclude_reason": null,
     "pages_checked": [],
-    "checked_at": "2026-12-12T21:17:05.622892+00:00",
+    "checked_at": "2026-12-13T09:25:12.572613+00:00",
     "status": "error",
     "details": {
       "rents": []
@@ -2773,27 +2949,57 @@
     "eligibility": "review",
     "exclude_reason": null,
     "pages_checked": [
-      "https://www.elanredmond.com/"
+      "https://elanredmond.com/",
+      "https://elanredmond.com/floorplans/"
     ],
-    "checked_at": "2026-12-12T21:17:06.112015+00:00",
+    "checked_at": "2026-12-13T09:25:13.092367+00:00",
     "status": "unknown",
     "details": {
-      "availability_signals": [],
+      "availability_signals": [
+        "apply\\s+now",
+        "check\\s+availability",
+        "schedule\\s+a\\s+tour"
+      ],
       "waitlist_signals": [],
-      "bedroom_types": [],
-      "rents": [],
-      "sqft": [],
-      "features": [],
-      "program_signals": []
+      "bedroom_types": [
+        "1br",
+        "2br",
+        "studio"
+      ],
+      "rents": [
+        2160.0,
+        2477.0,
+        2514.0,
+        2554.0,
+        3161.0,
+        3284.0,
+        3351.0
+      ],
+      "sqft": [
+        665.0,
+        818.0,
+        834.0,
+        906.0,
+        1125.0,
+        1252.0,
+        1268.0
+      ],
+      "features": [
+        "den",
+        "home\\s+office"
+      ],
+      "program_signals": [
+        "arch"
+      ]
     },
     "error": null,
-    "min_rent": null,
-    "max_rent": null,
-    "min_sqft": null,
-    "max_sqft": null,
+    "min_rent": 2160.0,
+    "max_rent": 3351.0,
+    "min_sqft": 665.0,
+    "max_sqft": 1268.0,
     "three_bedroom": false,
-    "den_flex": false,
-    "budget_flag": false,
+    "den_flex": true,
+    "budget_flag": true,
     "quality_control": {
       "rent_filter": "plausible_monthly_rent_range",
       "availability_filter": "strong_current_availability_signal_required"
@@ -2806,27 +3012,57 @@
     "eligibility": "review",
     "exclude_reason": null,
     "pages_checked": [
-      "https://elanredmond.com/"
+      "https://elanredmond.com/",
+      "https://elanredmond.com/floorplans/"
     ],
-    "checked_at": "2026-12-12T21:17:07.434320+00:00",
+    "checked_at": "2026-12-13T09:25:19.263676+00:00",
     "status": "unknown",
     "details": {
-      "availability_signals": [],
+      "availability_signals": [
+        "apply\\s+now",
+        "check\\s+availability",
+        "schedule\\s+a\\s+tour"
+      ],
       "waitlist_signals": [],
-      "bedroom_types": [],
-      "rents": [],
-      "sqft": [],
-      "features": [],
-      "program_signals": []
+      "bedroom_types": [
+        "1br",
+        "2br",
+        "studio"
+      ],
+      "rents": [
+        2160.0,
+        2477.0,
+        2514.0,
+        2554.0,
+        3161.0,
+        3284.0,
+        3351.0
+      ],
+      "sqft": [
+        665.0,
+        818.0,
+        834.0,
+        906.0,
+        1125.0,
+        1252.0,
+        1268.0
+      ],
+      "features": [
+        "den",
+        "home\\s+office"
+      ],
+      "program_signals": [
+        "arch"
+      ]
     },
     "error": null,
-    "min_rent": null,
-    "max_rent": null,
-    "min_sqft": null,
-    "max_sqft": null,
+    "min_rent": 2160.0,
+    "max_rent": 3351.0,
+    "min_sqft": 665.0,
+    "max_sqft": 1268.0,
     "three_bedroom": false,
-    "den_flex": false,
-    "budget_flag": false,
+    "den_flex": true,
+    "budget_flag": true,
     "quality_control": {
       "rent_filter": "plausible_monthly_rent_range",
       "availability_filter": "strong_current_availability_signal_required"
@@ -2839,27 +3075,117 @@
     "eligibility": "review",
     "exclude_reason": null,
     "pages_checked": [
-      "https://everlightapartments.com/floorplans/"
+      "https://everlightapartments.com/floorplans/",
+      "https://everlightapartments.com/floorplans/#content",
+      "https://everlightapartments.com/floorplans/unit-00bb6f2b557bdd338b93881d60074f43/",
+      "https://everlightapartments.com/floorplans/",
+      "https://everlightapartments.com/schedule-a-tour/"
     ],
-    "checked_at": "2026-12-12T21:17:08.758475+00:00",
+    "checked_at": "2026-12-13T09:25:22.403213+00:00",
     "status": "unknown",
     "details": {
-      "availability_signals": [],
+      "availability_signals": [
+        "available\\s+now",
+        "schedule\\s+a\\s+tour"
+      ],
       "waitlist_signals": [],
-      "bedroom_types": [],
-      "rents": [],
-      "sqft": [],
-      "features": [],
-      "program_signals": []
+      "bedroom_types": [
+        "1br",
+        "2br",
+        "studio"
+      ],
+      "rents": [
+        1883.0,
+        1889.0,
+        1899.0,
+        1905.0,
+        2019.0,
+        2025.0,
+        2039.0,
+        2045.0,
+        2058.0,
+        2064.0,
+        2071.0,
+        2076.0,
+        2077.0,
+        2079.0,
+        2082.0,
+        2085.0,
+        2104.0,
+        2107.0,
+        2110.0,
+        2113.0,
+        2127.0,
+        2133.0,
+        2164.0,
+        2170.0,
+        2174.0,
+        2175.0,
+        2180.0,
+        2181.0,
+        2187.0,
+        2204.0,
+        2210.0,
+        2218.0,
+        2224.0,
+        2301.0,
+        2307.0,
+        2337.0,
+        2343.0,
+        2429.0,
+        2435.0,
+        2567.0,
+        2573.0,
+        2642.0,
+        2648.0,
+        2747.0,
+        2753.0,
+        2790.0,
+        2796.0,
+        2802.0,
+        2808.0,
+        2962.0,
+        2968.0,
+        3221.0,
+        3227.0,
+        3421.0,
+        3427.0,
+        3852.0,
+        3858.0
+      ],
+      "sqft": [
+        498.0,
+        531.0,
+        553.0,
+        555.0,
+        588.0,
+        604.0,
+        606.0,
+        640.0,
+        711.0,
+        752.0,
+        755.0,
+        796.0,
+        840.0,
+        1089.0,
+        1186.0
+      ],
+      "features": [
+        "flex\\s+(?:room|space)",
+        "loft"
+      ],
+      "program_signals": [
+        "arch"
+      ]
     },
     "error": null,
-    "min_rent": null,
-    "max_rent": null,
-    "min_sqft": null,
-    "max_sqft": null,
+    "min_rent": 1883.0,
+    "max_rent": 3858.0,
+    "min_sqft": 498.0,
+    "max_sqft": 1186.0,
     "three_bedroom": false,
-    "den_flex": false,
-    "budget_flag": false,
+    "den_flex": true,
+    "budget_flag": true,
     "quality_control": {
       "rent_filter": "plausible_monthly_rent_range",
       "availability_filter": "strong_current_availability_signal_required"
@@ -2878,7 +3204,7 @@
       "https://www.bozzuto.com/contact-us",
       "https://www.bozzuto.com/apartments-for-rent/wa/redmond/the-heron-flats-and-lofts/floor-plans"
     ],
-    "checked_at": "2026-12-12T21:17:10.122143+00:00",
+    "checked_at": "2026-12-13T09:25:30.542089+00:00",
     "status": "unknown",
     "details": {
       "availability_signals": [
@@ -2923,7 +3249,7 @@
     "eligibility": "review",
     "exclude_reason": null,
     "pages_checked": [],
-    "checked_at": "2026-12-12T21:17:15.450076+00:00",
+    "checked_at": "2026-12-13T09:25:36.655974+00:00",
     "status": "error",
     "details": {
       "rents": []
@@ -2944,7 +3270,7 @@
     "eligibility": "review",
     "exclude_reason": null,
     "pages_checked": [],
-    "checked_at": "2026-12-12T21:17:15.545344+00:00",
+    "checked_at": "2026-12-13T09:25:36.930373+00:00",
     "status": "error",
     "details": {
       "rents": []
@@ -2965,7 +3291,7 @@
     "eligibility": "review",
     "exclude_reason": null,
     "pages_checked": [],
-    "checked_at": "2026-12-12T21:17:15.951891+00:00",
+    "checked_at": "2026-12-13T09:25:37.242702+00:00",
     "status": "error",
     "details": {
       "rents": []
@@ -2986,7 +3312,7 @@
     "eligibility": "review",
     "exclude_reason": null,
     "pages_checked": [],
-    "checked_at": "2026-12-12T21:17:16.076408+00:00",
+    "checked_at": "2026-12-13T09:25:37.440315+00:00",
     "status": "error",
     "details": {
       "rents": []
@@ -3007,7 +3333,7 @@
     "eligibility": "review",
     "exclude_reason": null,
     "pages_checked": [],
-    "checked_at": "2026-12-12T21:17:16.434856+00:00",
+    "checked_at": "2026-12-13T09:25:37.979329+00:00",
     "status": "error",
     "details": {
       "rents": []
@@ -3028,7 +3354,7 @@
     "eligibility": "review",
     "exclude_reason": null,
     "pages_checked": [],
-    "checked_at": "2026-12-12T21:17:16.538644+00:00",
+    "checked_at": "2026-12-13T09:25:38.207394+00:00",
     "status": "error",
     "details": {
       "rents": []
@@ -3055,7 +3381,7 @@
       "https://www.overlakestation.com/floorplans/?floorplan=plan-a-147",
       "https://www.overlakestation.com/floorplans/?floorplan=plan-b-144"
     ],
-    "checked_at": "2026-12-12T21:17:16.577531+00:00",
+    "checked_at": "2026-12-13T09:25:38.280721+00:00",
     "status": "unknown",
     "details": {
       "availability_signals": [
@@ -3107,30 +3433,26 @@
       "https://www.avaloncommunities.com/about-us/",
       "https://www.avaloncommunities.com/about-us/esg/"
     ],
-    "checked_at": "2026-12-12T21:17:23.086954+00:00",
+    "checked_at": "2026-12-13T09:25:44.406209+00:00",
     "status": "unknown",
     "details": {
       "availability_signals": [],
       "waitlist_signals": [],
       "bedroom_types": [
         "1br",
-        "2br",
         "3br",
         "studio"
       ],
       "rents": [
         2080.0,
         2403.0,
-        2735.0,
-        3354.0,
+        3359.0,
         3653.0,
         4195.0,
-        4266.0,
         4480.0
       ],
       "sqft": [
         763.0,
-        916.0,
         1501.0
       ],
       "features": [
@@ -3159,7 +3481,7 @@
     "eligibility": "review",
     "exclude_reason": null,
     "pages_checked": [],
-    "checked_at": "2026-12-12T21:17:28.918369+00:00",
+    "checked_at": "2026-12-13T09:25:50.302358+00:00",
     "status": "error",
     "details": {
       "rents": []
@@ -3180,7 +3502,7 @@
     "eligibility": "review",
     "exclude_reason": null,
     "pages_checked": [],
-    "checked_at": "2026-12-12T21:17:29.024041+00:00",
+    "checked_at": "2026-12-13T09:25:50.495000+00:00",
     "status": "error",
     "details": {
       "rents": []
@@ -3207,7 +3529,7 @@
       "https://www.redmondplaceapts.com/apartments/wa/redmond/virtual-tour",
       "https://www.redmondplaceapts.com/apartments/wa/redmond/amenities"
     ],
-    "checked_at": "2026-12-12T21:17:29.056884+00:00",
+    "checked_at": "2026-12-13T09:25:50.564580+00:00",
     "status": "unknown",
     "details": {
       "availability_signals": [
@@ -3244,7 +3566,7 @@
     "eligibility": "review",
     "exclude_reason": null,
     "pages_checked": [],
-    "checked_at": "2026-12-12T21:17:34.510195+00:00",
+    "checked_at": "2026-12-13T09:25:56.423269+00:00",
     "status": "error",
     "details": {
       "rents": []
@@ -3265,7 +3587,7 @@
     "eligibility": "review",
     "exclude_reason": null,
     "pages_checked": [],
-    "checked_at": "2026-12-12T21:17:34.570418+00:00",
+    "checked_at": "2026-12-13T09:25:56.471872+00:00",
     "status": "error",
     "details": {
       "rents": []
@@ -3286,7 +3608,7 @@
     "eligibility": "review",
     "exclude_reason": null,
     "pages_checked": [],
-    "checked_at": "2026-12-12T21:17:34.609715+00:00",
+    "checked_at": "2026-12-13T09:25:56.542954+00:00",
     "status": "error",
     "details": {
       "rents": []
@@ -3313,7 +3635,7 @@
       "https://www.skylineredmond.com/apartments/wa/redmond/virtual-tour",
       "https://www.skylineredmond.com/apartments/wa/redmond/amenities"
     ],
-    "checked_at": "2026-12-12T21:17:34.715969+00:00",
+    "checked_at": "2026-12-13T09:25:56.829650+00:00",
     "status": "unknown",
     "details": {
       "availability_signals": [
@@ -3350,7 +3672,7 @@
     "pages_checked": [
       "https://www.stationhouseredmond.com/"
     ],
-    "checked_at": "2026-12-12T21:17:40.256924+00:00",
+    "checked_at": "2026-12-13T09:26:02.523974+00:00",
     "status": "unknown",
     "details": {
       "availability_signals": [
@@ -3384,7 +3706,7 @@
     "eligibility": "review",
     "exclude_reason": null,
     "pages_checked": [],
-    "checked_at": "2026-12-12T21:17:41.431004+00:00",
+    "checked_at": "2026-12-13T09:26:03.811413+00:00",
     "status": "error",
     "details": {
       "rents": []
@@ -3405,27 +3727,126 @@
     "eligibility": "review",
     "exclude_reason": null,
     "pages_checked": [
-      "https://livetalisman.com/"
+      "https://livetalisman.com/",
+      "https://livetalisman.com/floorplans/"
     ],
-    "checked_at": "2026-12-12T21:17:41.461704+00:00",
+    "checked_at": "2026-12-13T09:26:03.877667+00:00",
     "status": "unknown",
     "details": {
-      "availability_signals": [],
+      "availability_signals": [
+        "apply\\s+now",
+        "schedule\\s+a\\s+tour"
+      ],
       "waitlist_signals": [],
-      "bedroom_types": [],
-      "rents": [],
-      "sqft": [],
-      "features": [],
+      "bedroom_types": [
+        "1br",
+        "2br",
+        "3br",
+        "studio"
+      ],
+      "rents": [
+        1896.0,
+        1913.0,
+        1922.0,
+        1939.0,
+        1996.0,
+        2022.0,
+        2068.0,
+        2094.0,
+        2151.0,
+        2177.0,
+        2181.0,
+        2207.0,
+        2241.0,
+        2248.0,
+        2267.0,
+        2274.0,
+        2313.0,
+        2339.0,
+        2490.0,
+        2500.0,
+        2516.0,
+        2526.0,
+        2650.0,
+        2676.0,
+        2749.0,
+        2775.0,
+        2884.0,
+        2910.0,
+        3052.0,
+        3077.0,
+        3078.0,
+        3103.0,
+        3141.0,
+        3167.0,
+        3249.0,
+        3275.0,
+        3722.0,
+        3748.0,
+        3835.0,
+        3861.0,
+        4699.0,
+        4725.0
+      ],
+      "sqft": [
+        495.0,
+        569.0,
+        631.0,
+        642.0,
+        650.0,
+        651.0,
+        663.0,
+        665.0,
+        671.0,
+        715.0,
+        716.0,
+        739.0,
+        774.0,
+        775.0,
+        782.0,
+        800.0,
+        828.0,
+        834.0,
+        852.0,
+        863.0,
+        888.0,
+        923.0,
+        930.0,
+        944.0,
+        945.0,
+        984.0,
+        1103.0,
+        1131.0,
+        1155.0,
+        1161.0,
+        1170.0,
+        1185.0,
+        1207.0,
+        1243.0,
+        1294.0,
+        1296.0,
+        1297.0,
+        1360.0,
+        1362.0,
+        1422.0,
+        1428.0,
+        1521.0
+      ],
+      "features": [
+        "+\\s*den",
+        "den",
+        "loft"
+      ],
       "program_signals": []
     },
     "error": null,
-    "min_rent": null,
-    "max_rent": null,
-    "min_sqft": null,
-    "max_sqft": null,
-    "three_bedroom": false,
-    "den_flex": false,
-    "budget_flag": false,
+    "min_rent": 1896.0,
+    "max_rent": 4725.0,
+    "min_sqft": 495.0,
+    "max_sqft": 1521.0,
+    "three_bedroom": true,
+    "den_flex": true,
+    "budget_flag": true,
     "quality_control": {
       "rent_filter": "plausible_monthly_rent_range",
       "availability_filter": "strong_current_availability_signal_required"
@@ -3438,7 +3859,7 @@
     "eligibility": "review",
     "exclude_reason": null,
     "pages_checked": [],
-    "checked_at": "2026-12-12T21:17:42.786918+00:00",
+    "checked_at": "2026-12-13T09:26:08.669650+00:00",
     "status": "error",
     "details": {
       "rents": []
@@ -3459,7 +3880,7 @@
     "eligibility": "review",
     "exclude_reason": null,
     "pages_checked": [],
-    "checked_at": "2026-12-12T21:17:42.944883+00:00",
+    "checked_at": "2026-12-13T09:26:08.994613+00:00",
     "status": "error",
     "details": {
       "rents": []
@@ -3480,7 +3901,7 @@
     "eligibility": "review",
     "exclude_reason": null,
     "pages_checked": [],
-    "checked_at": "2026-12-12T21:17:43.411859+00:00",
+    "checked_at": "2026-12-13T09:26:09.944278+00:00",
     "status": "error",
     "details": {
       "rents": []
@@ -3507,7 +3928,7 @@
       "https://www.docksatredmond.com/apartments/wa/redmond/location",
       "https://www.docksatredmond.com/apartments/wa/redmond/residents"
     ],
-    "checked_at": "2026-12-12T21:17:43.501081+00:00",
+    "checked_at": "2026-12-13T09:26:10.189549+00:00",
     "status": "unknown",
     "details": {
       "availability_signals": [
@@ -3549,7 +3970,7 @@
       "https://www.simpsonpropertygroup.com/apartments/redmond-washington/the-lodge-at-redmond-ridge/schedule-tour",
       "https://www.simpsonpropertygroup.com/apartments/redmond-washington/the-lodge-at-redmond-ridge/resident-portal"
     ],
-    "checked_at": "2026-12-12T21:17:48.955710+00:00",
+    "checked_at": "2026-12-13T09:26:16.136727+00:00",
     "status": "unknown",
     "details": {
       "availability_signals": [
@@ -3623,7 +4044,7 @@
       "https://www.theluke.com/apartments/wa/redmond/gallery",
       "https://www.theluke.com/apartments/wa/redmond/location"
     ],
-    "checked_at": "2026-12-12T21:17:54.596794+00:00",
+    "checked_at": "2026-12-13T09:26:27.267802+00:00",
     "status": "unknown",
     "details": {
       "availability_signals": [
@@ -3663,7 +4084,7 @@
       "https://thespokeredmond.com/",
       "https://thespokeredmond.com/floorplans/"
     ],
-    "checked_at": "2026-12-12T21:17:59.987513+00:00",
+    "checked_at": "2026-12-13T09:26:33.127889+00:00",
     "status": "unknown",
     "details": {
       "availability_signals": [
@@ -3701,27 +4122,126 @@
     "eligibility": "review",
     "exclude_reason": null,
     "pages_checked": [
-      "https://www.triangleredmond.com/"
+      "https://triangleredmond.com/",
+      "https://triangleredmond.com/floorplans/"
     ],
-    "checked_at": "2026-12-12T21:18:02.486338+00:00",
+    "checked_at": "2026-12-13T09:26:35.954047+00:00",
     "status": "unknown",
     "details": {
-      "availability_signals": [],
+      "availability_signals": [
+        "apply\\s+now",
+        "schedule\\s+a\\s+tour"
+      ],
       "waitlist_signals": [],
-      "bedroom_types": [],
-      "rents": [],
-      "sqft": [],
-      "features": [],
-      "program_signals": []
+      "bedroom_types": [
+        "1br",
+        "2br",
+        "studio"
+      ],
+      "rents": [
+        2028.0,
+        2076.0,
+        2104.0,
+        2150.0,
+        2152.0,
+        2198.0,
+        2250.0,
+        2298.0,
+        2346.0,
+        2385.0,
+        2394.0,
+        2433.0,
+        2550.0,
+        2595.0,
+        2598.0,
+        2624.0,
+        2637.0,
+        2643.0,
+        2672.0,
+        2685.0,
+        2876.0,
+        2924.0,
+        3221.0,
+        3233.0,
+        3269.0,
+        3281.0,
+        3394.0,
+        3442.0
+      ],
+      "sqft": [
+        560.0,
+        592.0,
+        604.0,
+        611.0,
+        626.0,
+        635.0,
+        644.0,
+        648.0,
+        649.0,
+        681.0,
+        690.0,
+        696.0,
+        702.0,
+        711.0,
+        714.0,
+        738.0,
+        739.0,
+        741.0,
+        761.0,
+        765.0,
+        766.0,
+        777.0,
+        787.0,
+        797.0,
+        798.0,
+        809.0,
+        818.0,
+        821.0,
+        822.0,
+        834.0,
+        854.0,
+        861.0,
+        886.0,
+        888.0,
+        898.0,
+        932.0,
+        939.0,
+        958.0,
+        1009.0,
+        1021.0,
+        1028.0,
+        1059.0,
+        1078.0,
+        1085.0,
+        1092.0,
+        1126.0,
+        1128.0,
+        1143.0,
+        1199.0,
+        1211.0,
+        1240.0,
+        1312.0,
+        1333.0,
+        1366.0,
+        1375.0,
+        1455.0
+      ],
+      "features": [
+        "den",
+        "loft"
+      ],
+      "program_signals": [
+        "arch"
+      ]
     },
     "error": null,
-    "min_rent": null,
-    "max_rent": null,
-    "min_sqft": null,
-    "max_sqft": null,
+    "min_rent": 2028.0,
+    "max_rent": 3442.0,
+    "min_sqft": 560.0,
+    "max_sqft": 1455.0,
     "three_bedroom": false,
-    "den_flex": false,
-    "budget_flag": false,
+    "den_flex": true,
+    "budget_flag": true,
     "quality_control": {
       "rent_filter": "plausible_monthly_rent_range",
       "availability_filter": "strong_current_availability_signal_required"
@@ -3740,7 +4260,7 @@
       "https://www.townsideflats.com/floorplans/one-bedroom",
       "https://www.townsideflats.com/floorplans/one-bedroom/1x1-620-sq-ft"
     ],
-    "checked_at": "2026-12-12T21:18:03.836439+00:00",
+    "checked_at": "2026-12-13T09:26:39.827499+00:00",
     "status": "unknown",
     "details": {
       "availability_signals": [
@@ -3788,27 +4308,130 @@
     "eligibility": "review",
     "exclude_reason": null,
     "pages_checked": [
-      "https://triangleredmond.com/floorplans/"
+      "https://triangleredmond.com/floorplans/",
+      "https://triangleredmond.com/floorplans/#content",
+      "https://triangleredmond.com/p/1-bedroom-apartments/",
+      "https://triangleredmond.com/p/2-bedroom-apartments/",
+      "https://triangleredmond.com/amenities/"
     ],
-    "checked_at": "2026-12-12T21:18:13.753233+00:00",
+    "checked_at": "2026-12-13T09:26:52.530782+00:00",
     "status": "unknown",
     "details": {
-      "availability_signals": [],
+      "availability_signals": [
+        "apply\\s+now",
+        "schedule\\s+a\\s+tour"
+      ],
       "waitlist_signals": [],
-      "bedroom_types": [],
-      "rents": [],
-      "sqft": [],
-      "features": [],
-      "program_signals": []
+      "bedroom_types": [
+        "1br",
+        "2br",
+        "studio"
+      ],
+      "rents": [
+        2028.0,
+        2076.0,
+        2104.0,
+        2150.0,
+        2152.0,
+        2198.0,
+        2250.0,
+        2298.0,
+        2346.0,
+        2385.0,
+        2394.0,
+        2433.0,
+        2550.0,
+        2595.0,
+        2598.0,
+        2624.0,
+        2637.0,
+        2643.0,
+        2672.0,
+        2685.0,
+        2876.0,
+        2924.0,
+        3221.0,
+        3233.0,
+        3269.0,
+        3281.0,
+        3394.0,
+        3442.0
+      ],
+      "sqft": [
+        560.0,
+        592.0,
+        604.0,
+        611.0,
+        626.0,
+        635.0,
+        644.0,
+        648.0,
+        649.0,
+        681.0,
+        690.0,
+        696.0,
+        702.0,
+        711.0,
+        714.0,
+        738.0,
+        739.0,
+        741.0,
+        761.0,
+        765.0,
+        766.0,
+        777.0,
+        787.0,
+        797.0,
+        798.0,
+        809.0,
+        818.0,
+        821.0,
+        822.0,
+        834.0,
+        854.0,
+        861.0,
+        886.0,
+        888.0,
+        898.0,
+        932.0,
+        939.0,
+        958.0,
+        1009.0,
+        1021.0,
+        1028.0,
+        1059.0,
+        1078.0,
+        1085.0,
+        1092.0,
+        1126.0,
+        1128.0,
+        1143.0,
+        1199.0,
+        1211.0,
+        1240.0,
+        1312.0,
+        1333.0,
+        1366.0,
+        1375.0,
+        1455.0
+      ],
+      "features": [
+        "den",
+        "home\\s+office",
+        "loft"
+      ],
+      "program_signals": [
+        "arch"
+      ]
     },
     "error": null,
-    "min_rent": null,
-    "max_rent": null,
-    "min_sqft": null,
-    "max_sqft": null,
+    "min_rent": 2028.0,
+    "max_rent": 3442.0,
+    "min_sqft": 560.0,
+    "max_sqft": 1455.0,
     "three_bedroom": false,
-    "den_flex": false,
-    "budget_flag": false,
+    "den_flex": true,
+    "budget_flag": true,
     "quality_control": {
       "rent_filter": "plausible_monthly_rent_range",
       "availability_filter": "strong_current_availability_signal_required"
@@ -3821,7 +4444,7 @@
     "eligibility": "review",
     "exclude_reason": null,
     "pages_checked": [],
-    "checked_at": "2026-12-12T21:18:15.081074+00:00",
+    "checked_at": "2026-12-13T09:27:00.350228+00:00",
     "status": "error",
     "details": {
       "rents": []
@@ -3845,7 +4468,7 @@
       "https://www.eastrailflatswoodinville.com/",
       "https://www.eastrailflatswoodinville.com/floorplans/"
     ],
-    "checked_at": "2026-12-12T21:18:15.128881+00:00",
+    "checked_at": "2026-12-13T09:27:00.510756+00:00",
     "status": "unknown",
     "details": {
       "availability_signals": [
