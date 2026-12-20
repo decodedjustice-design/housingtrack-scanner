@@ -1,222 +1,278 @@
 {
-  "generated_at": "2026-12-20T18:12:24.451170+00:00",
-  "lead_count": 27,
+  "generated_at": "2026-12-20T23:05:37.459973+00:00",
+  "lead_count": 34,
   "leads": [
     {
       "source": "Apartments.com",
+      "city": "Kirkland",
+      "query_term": "arch",
+      "status": "error",
+      "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Aapartments.com%2B%2522Kirkland%2522%2520arch%2520apartment&q=EgQ0pWc6GJK-odkGIjCHTT0SHmF-JIkOivavCJGsvBiXquDLDW24mErhwhQihzDtjhkRj6YSG8ZqIjjTdJEyAnJSWgFDYKP7l-Sn4uDbr",
+      "captured_at": "2026-12-20T23:04:50.319552+00:00"
+    },
+    {
+      "source": "Apartments.com",
+      "city": "Kirkland",
+      "query_term": "income restricted",
+      "status": "error",
+      "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Aapartments.com%2B%2522Kirkland%2522%2520income%2520restricted%2520apartment&q=EgQ0pWc6GJO-odkGIjBuSscUm8RY_Ztf23zWwDEAk21HawhVi6N1jArLbV27y-WR3W7x6-oyAn5TBr0hFusyAnJS",
+      "captured_at": "2026-12-20T23:04:51.740163+00:00"
+    },
+    {
+      "source": "Apartments.com",
+      "city": "Kirkland",
+      "query_term": "affordable",
+      "status": "error",
+      "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Aapartments.com%2B%2522Kirkland%2522%2520affordable%2520apartment&q=EgQ0pWc6GJS-odkGIjDPXegZW3JDr5dUUqFimMv69xzSCQVoZ0V11Ix_PDw_jIHfistlmS280CvDy0txmTAyAnJSWgFDYNzZnP-",
+      "captured_at": "2026-12-20T23:04:53.215698+00:00"
+    },
+    {
+      "source": "Apartments.com",
+      "city": "Kirkland",
+      "query_term": "moderate income",
+      "status": "error",
+      "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Aapartments.com%2B%2522Kirkland%2522%2520moderate%2520income%2520apartment&q=EgQ0pWc6GJa-odkGIjDeHZ-GaJ2Ue75FIx54P_QEAN8w-g1NSvFg6qam-3pzYtP_TL-XSiJ9-EmxLd01iDoyAnJSWg",
+      "captured_at": "2026-12-20T23:04:54.590482+00:00"
+    },
+    {
+      "source": "Apartments.com",
+      "city": "Woodinville",
+      "query_term": "mfte",
+      "status": "error",
+      "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Aapartments.com%2B%2522Woodinville%2522%2520mfte%2520apartment&q=EgQ0pWc6GJe-odkGIjCFhJJJgNkvkOcvNkyHrLGNZubYQdll0tjqCEgJRnufvpN-mh7fWt6nGyfJ-jWtjeEyAnJSWgFDYIH8gfP3oK",
+      "captured_at": "2026-12-20T23:04:55.910794+00:00"
+    },
+    {
+      "source": "Apartments.com",
       "city": "Woodinville",
       "query_term": "arch",
       "status": "error",
-      "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Aapartments.com%2B%2522Woodinville%2522%2520arch%2520apartment&q=EgQ0pVXlGOC0oNkGIjAje1hyo1hvwJoS1-ysl2bXxc5Rxd275xBF2F2dlxGL9A5NpuIWojDevbMVkfs4NNEyAnJSWgFDYMOWza7Q8M",
-      "captured_at": "2026-12-20T18:11:44.911121+00:00"
+      "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Aapartments.com%2B%2522Woodinville%2522%2520arch%2520apartment&q=EgQ0pWc6GJi-odkGIjDCdnDTrHjwT_i4isHHyyhqQmlfIMgG6QIXYatfMcpXexfPfqlFQ_djnqk9F8CDdrMyAnJSWgFDYJDch6a_3s",
+      "captured_at": "2026-12-20T23:04:57.267668+00:00"
+    },
+    {
+      "source": "Apartments.com",
+      "city": "Woodinville",
+      "query_term": "income restricted",
+      "status": "error",
+      "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Aapartments.com%2B%2522Woodinville%2522%2520income%2520restricted%2520apartment&q=EgQ0pWc6GJq-odkGIjAPUd4Z6xg_FLGVXC_kil-pz2bLwAFJ2kYJicov007To6rcH9b0KAjtROPNnjx2N18yA",
+      "captured_at": "2026-12-20T23:04:58.693175+00:00"
+    },
+    {
+      "source": "Apartments.com",
+      "city": "Woodinville",
+      "query_term": "affordable",
+      "status": "error",
+      "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Aapartments.com%2B%2522Woodinville%2522%2520affordable%2520apartment&q=EgQ0pWc6GJu-odkGIjC1NXqMe9SZ2c9N5xdyBM09u0imoVXjtfRUg9fBsLc87LSk4m5fQ8TSejQh77nvLUQyAnJSWgFDYOnA",
+      "captured_at": "2026-12-20T23:05:00.173070+00:00"
     },
     {
       "source": "Apartments.com",
       "city": "Woodinville",
       "query_term": "moderate income",
       "status": "error",
-      "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Aapartments.com%2B%2522Woodinville%2522%2520moderate%2520income%2520apartment&q=EgQ0pVXlGOS0oNkGIjAo4ZwfFIre-VG3WSGjFi4_nR-Gb0cgSSGPlLLR0mUlpe6qwdByKtlDkdXX203_A60yAnJ",
-      "captured_at": "2026-12-20T18:11:48.556892+00:00"
+      "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Aapartments.com%2B%2522Woodinville%2522%2520moderate%2520income%2520apartment&q=EgQ0pWc6GJ2-odkGIjBIBXkn1finhNpPrM3jw8RIy3YhonmO4VA4Wmop6G-goBq-x1lM3XLdhD18o6zNVXwyAnJ",
+      "captured_at": "2026-12-20T23:05:01.447421+00:00"
     },
     {
       "source": "Apartment Finder",
       "city": "Redmond",
       "query_term": "mfte",
       "status": "error",
-      "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Aapartmentfinder.com%2B%2522Redmond%2522%2520mfte%2520apartment&q=EgQ0pVXlGOW0oNkGIjCJNpytGNzssLYNFe6kKONiLVkgiHfLreIU81sUso3sbrkmplOl378gMLZYM7An73syAnJSWgFDYOzw4bvQ-",
-      "captured_at": "2026-12-20T18:11:49.968232+00:00"
+      "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Aapartmentfinder.com%2B%2522Redmond%2522%2520mfte%2520apartment&q=EgQ0pWc6GJ6-odkGIjC2F93V3JEbO_IDGGRD4Sh7VRV0PDxAQGwc6h7qffBw9xR_2hs26t71do-popZ2gzUyAnJSWgFDYM3ekOLd4",
+      "captured_at": "2026-12-20T23:05:02.949120+00:00"
     },
     {
       "source": "Apartment Finder",
       "city": "Redmond",
       "query_term": "arch",
       "status": "error",
-      "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Aapartmentfinder.com%2B%2522Redmond%2522%2520arch%2520apartment&q=EgQ0pVXlGOa0oNkGIjBiqjt5dpOBaVLOlWpyvfgoAKrFoh2qMnLJv01eA031Bq5WMriH9LqSiuI2rrbpVMUyAnJSWgFDYMCI1aGL-",
-      "captured_at": "2026-12-20T18:11:51.317770+00:00"
+      "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Aapartmentfinder.com%2B%2522Redmond%2522%2520arch%2520apartment&q=EgQ0pWc6GJ--odkGIjD9ZI6nF65JS0329qSUDl1WKBvfkN80mScD7Y2VdDPdndeLmqzuhh2h9ImKsdGBT_wyAnJSWgFDYKCW4KP68",
+      "captured_at": "2026-12-20T23:05:04.477443+00:00"
     },
     {
       "source": "Apartment Finder",
       "city": "Redmond",
       "query_term": "income restricted",
       "status": "error",
-      "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Aapartmentfinder.com%2B%2522Redmond%2522%2520income%2520restricted%2520apartment&q=EgQ0pVXlGOi0oNkGIjBRCV7pELt9848RCKAyTCjvYH9Mru7fKxC8bkyNh0xn04ZQ8b5Q8XYtLFsdogDnTtky",
-      "captured_at": "2026-12-20T18:11:52.673871+00:00"
+      "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Aapartmentfinder.com%2B%2522Redmond%2522%2520income%2520restricted%2520apartment&q=EgQ0pWc6GKG-odkGIjCLfvf3RM-0QROJOoug4Id9sCiTU5Mu5Lt6ifgZd9UMf0w7CccqCx0aTDTvAEWr-7wy",
+      "captured_at": "2026-12-20T23:05:05.841440+00:00"
     },
     {
       "source": "Apartment Finder",
       "city": "Redmond",
       "query_term": "affordable",
       "status": "error",
-      "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Aapartmentfinder.com%2B%2522Redmond%2522%2520affordable%2520apartment&q=EgQ0pVXlGOm0oNkGIjAIg5NaVxZvSHoc0h_ECMLGXn-uiuNZG2U8wwcowp8uZVcEfA-efkLgrBvJubzxhCIyAnJSWgFDYKa",
-      "captured_at": "2026-12-20T18:11:53.991885+00:00"
+      "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Aapartmentfinder.com%2B%2522Redmond%2522%2520affordable%2520apartment&q=EgQ0pWc6GKK-odkGIjBCh5cfnKxZ3MNkfPApUVBiujPW9B5XlqJAoZYo_d1Pkw-_kLn6wuRGPnem9KR6j_4yAnJSWgFDYKj",
+      "captured_at": "2026-12-20T23:05:07.344828+00:00"
     },
     {
       "source": "Apartment Finder",
       "city": "Redmond",
       "query_term": "moderate income",
       "status": "error",
-      "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Aapartmentfinder.com%2B%2522Redmond%2522%2520moderate%2520income%2520apartment&q=EgQ0pVXlGOu0oNkGIjBHYOiMcBFpZY_DT5uaV2VrBx5TlJV3r19_tX6ANpUPjdHAyGULg-cktTvURu5arGEyAn",
-      "captured_at": "2026-12-20T18:11:55.277418+00:00"
+      "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Aapartmentfinder.com%2B%2522Redmond%2522%2520moderate%2520income%2520apartment&q=EgQ0pWc6GKS-odkGIjBd48n9l3MdC-XK03e_grWcS9UFcuBwkkJBYZMENKl2GucaxL8oX5vd_IVostado1QyAn",
+      "captured_at": "2026-12-20T23:05:08.690780+00:00"
     },
     {
       "source": "Apartment Finder",
       "city": "Bellevue",
       "query_term": "mfte",
       "status": "error",
-      "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Aapartmentfinder.com%2B%2522Bellevue%2522%2520mfte%2520apartment&q=EgQ0pVXlGOy0oNkGIjBHlLMmOtK1PrWAxM_n7495PmgRzpo-sRV7YxMBFbMNVmb1PWAZ3SGcvUaYxfNocuMyAnJSWgFDYKmLzb2F",
-      "captured_at": "2026-12-20T18:11:56.793812+00:00"
+      "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Aapartmentfinder.com%2B%2522Bellevue%2522%2520mfte%2520apartment&q=EgQ0pWc6GKW-odkGIjDNwC3XJG_YmGoLi15PTvIYYjeiY1PgFXJDw_DDdnpxiGmR8Z-KF7Ns_LuKwnD8y4wyAnJSWgFDYLzVpMX6",
+      "captured_at": "2026-12-20T23:05:10.090394+00:00"
     },
     {
       "source": "Apartment Finder",
       "city": "Bellevue",
       "query_term": "arch",
       "status": "error",
-      "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Aapartmentfinder.com%2B%2522Bellevue%2522%2520arch%2520apartment&q=EgQ0pVXlGO20oNkGIjA2j58igif4HMeDDsLHOlcCSS-8Rbwwjfn-WPOXIHo1Jtj2mKNFIH0j3OQT_7l9-JsyAnJSWgFDYLXXzeOc",
-      "captured_at": "2026-12-20T18:11:58.124107+00:00"
+      "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Aapartmentfinder.com%2B%2522Bellevue%2522%2520arch%2520apartment&q=EgQ0pWc6GKe-odkGIjCGwnAhKpj_M1ENqdux_LJqq_qYVxLxOiYoMEVfbjUfi7u_FD_zn-DGHiMjO8efwmkyAnJSWgFDYIPnlpHn",
+      "captured_at": "2026-12-20T23:05:11.395198+00:00"
     },
     {
       "source": "Apartment Finder",
       "city": "Bellevue",
       "query_term": "income restricted",
       "status": "error",
-      "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Aapartmentfinder.com%2B%2522Bellevue%2522%2520income%2520restricted%2520apartment&q=EgQ0pVXlGO-0oNkGIjDDT6q44IH3ewQ60jgYrXMKS9r1n8mxSAhLZzABHj32A1RGLxaguJn6ZLSeDFnITSY",
-      "captured_at": "2026-12-20T18:11:59.519729+00:00"
+      "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Aapartmentfinder.com%2B%2522Bellevue%2522%2520income%2520restricted%2520apartment&q=EgQ0pWc6GKi-odkGIjALSZrperCDAmfMnNbFzWB6MD5b19kmJKAUrCUW07Es5Mu8uGeFZu77-fbosviRvHU",
+      "captured_at": "2026-12-20T23:05:12.879904+00:00"
     },
     {
       "source": "Apartment Finder",
       "city": "Bellevue",
       "query_term": "affordable",
       "status": "error",
-      "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Aapartmentfinder.com%2B%2522Bellevue%2522%2520affordable%2520apartment&q=EgQ0pVXlGPC0oNkGIjAUwsH_JpyTK9SYJtl3jH8ate_KfqgnN_QIcug-Uzw-yePZ57i4JSAPkqBWOVE12voyAnJSWgFDYO",
-      "captured_at": "2026-12-20T18:12:01.030780+00:00"
+      "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Aapartmentfinder.com%2B%2522Bellevue%2522%2520affordable%2520apartment&q=EgQ0pWc6GKm-odkGIjBGCQnkNgt1Erji7nwAcnnhWYFLSC-HuKGRtRQT0F7jDyozfA8DfQRdXAou70K3OsQyAnJSWgFDYL",
+      "captured_at": "2026-12-20T23:05:14.183828+00:00"
     },
     {
       "source": "Apartment Finder",
       "city": "Bellevue",
       "query_term": "moderate income",
       "status": "error",
-      "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Aapartmentfinder.com%2B%2522Bellevue%2522%2520moderate%2520income%2520apartment&q=EgQ0pVXlGPK0oNkGIjBCEH8Y7P8662OdTdarBIM5I3EqgxUjoKtLSHxplnzopWTyGCA38E3-Nuq-IGaF97kyA",
-      "captured_at": "2026-12-20T18:12:02.522780+00:00"
+      "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Aapartmentfinder.com%2B%2522Bellevue%2522%2520moderate%2520income%2520apartment&q=EgQ0pWc6GKu-odkGIjALBRr28s1_mO49aXgyoVSQ9PJF_A7iAfUII1JDfXluyE1FerEZqU9VCTiDgS3-XtYyA",
+      "captured_at": "2026-12-20T23:05:15.693944+00:00"
     },
     {
       "source": "Apartment Finder",
       "city": "Bothell",
       "query_term": "mfte",
       "status": "error",
-      "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Aapartmentfinder.com%2B%2522Bothell%2522%2520mfte%2520apartment&q=EgQ0pVXlGPO0oNkGIjAoSkai7B-RCuVCuurAuknp-eDdMZmfhJBJUkuXUVkxmEHL2aZGhotnxXFu7DGcveoyAnJSWgFDYLDowtKXh",
-      "captured_at": "2026-12-20T18:12:03.862227+00:00"
+      "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Aapartmentfinder.com%2B%2522Bothell%2522%2520mfte%2520apartment&q=EgQ0pWc6GKy-odkGIjBc-qA5nMS-oFR4M0rfk3csx3o47vQEpKrT3-wM6uuinyw3WXABLyVL6JGYasb1j2kyAnJSWgFDYLGM4Nrm_",
+      "captured_at": "2026-12-20T23:05:17.068116+00:00"
     },
     {
       "source": "Apartment Finder",
       "city": "Bothell",
       "query_term": "arch",
       "status": "error",
-      "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Aapartmentfinder.com%2B%2522Bothell%2522%2520arch%2520apartment&q=EgQ0pVXlGPS0oNkGIjALCl8skkfP0oQfrF3KwRI-Bsu3aqtICUTr71p4ICOalY1chlx5l5pDsPtr2COvtR8yAnJSWgFDYI6zm9uCo",
-      "captured_at": "2026-12-20T18:12:05.144796+00:00"
+      "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Aapartmentfinder.com%2B%2522Bothell%2522%2520arch%2520apartment&q=EgQ0pWc6GK6-odkGIjDG2PLt7q52aIqDqZ9u1ufaQSPiBEr5hU2jMM2D4IfXf_iGTLUoNTJz8YflL5tbK4UyAnJSWgFDYK2OyqLsx",
+      "captured_at": "2026-12-20T23:05:18.466138+00:00"
     },
     {
       "source": "Apartment Finder",
       "city": "Bothell",
       "query_term": "income restricted",
       "status": "error",
-      "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Aapartmentfinder.com%2B%2522Bothell%2522%2520income%2520restricted%2520apartment&q=EgQ0pVXlGPa0oNkGIjDXVrqAwJn6nnJdcbh4EJ0n6b9cNluxctiWmhmKtUzD9tVJtv4vH7g2YpcfcvKQA7Qy",
-      "captured_at": "2026-12-20T18:12:06.678173+00:00"
+      "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Aapartmentfinder.com%2B%2522Bothell%2522%2520income%2520restricted%2520apartment&q=EgQ0pWc6GK--odkGIjC6lNf8U4-UbzUQPZJ-zhdpSxa-DQDGtSM8L-GsXvHLiksFdI4J40CG7r_ambVLRXoy",
+      "captured_at": "2026-12-20T23:05:19.874120+00:00"
     },
     {
       "source": "Apartment Finder",
       "city": "Bothell",
       "query_term": "affordable",
       "status": "error",
-      "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Aapartmentfinder.com%2B%2522Bothell%2522%2520affordable%2520apartment&q=EgQ0pVXlGPe0oNkGIjCVkMOvPYFTtpIlribRQvTCXi36Z3MMhKsXKp8R7xGvibyMaP2bOGRp-ioVD5q1uEYyAnJSWgFDYLn",
-      "captured_at": "2026-12-20T18:12:07.984864+00:00"
+      "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Aapartmentfinder.com%2B%2522Bothell%2522%2520affordable%2520apartment&q=EgQ0pWc6GLC-odkGIjDF5U_P9Lgn75VKRFWlLgSkocs_pYgMf4VOt9ZTktDmv4PaUXnv3TsKODvvqemFMsIyAnJSWgFDYMK",
+      "captured_at": "2026-12-20T23:05:21.251396+00:00"
     },
     {
       "source": "Apartment Finder",
       "city": "Bothell",
       "query_term": "moderate income",
       "status": "error",
-      "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Aapartmentfinder.com%2B%2522Bothell%2522%2520moderate%2520income%2520apartment&q=EgQ0pVXlGPm0oNkGIjDGptm79EZSAmgVRYLoW53EWXOpVUAunCredHHQw_acOs7blle54_S0-pU1iGtaMJEyAn",
-      "captured_at": "2026-12-20T18:12:09.315039+00:00"
+      "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Aapartmentfinder.com%2B%2522Bothell%2522%2520moderate%2520income%2520apartment&q=EgQ0pWc6GLK-odkGIjAwdxA2aihkknE76jOPF1DwQ2X7Au_PvVkAv6DbkG7RJKbJcVQsTu2rCYvJuK3kW5MyAn",
+      "captured_at": "2026-12-20T23:05:22.690968+00:00"
     },
     {
       "source": "Apartment Finder",
       "city": "Kirkland",
       "query_term": "mfte",
       "status": "error",
-      "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Aapartmentfinder.com%2B%2522Kirkland%2522%2520mfte%2520apartment&q=EgQ0pVXlGPq0oNkGIjBt0P-SvWmfHrqQ_NMk--Q53fxhZBo0JmBwBFDLmlR9t1rvMysXI2rdH2Xz-pXOvHwyAnJSWgFDYIyWpLSo",
-      "captured_at": "2026-12-20T18:12:10.737206+00:00"
+      "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Aapartmentfinder.com%2B%2522Kirkland%2522%2520mfte%2520apartment&q=EgQ0pWc6GLO-odkGIjCmlGMJYDzBoJFUdzmG9YoPKdLYBXlFFfel9MtAz9ejCKQukq7ktPvKgc1vSIcPpWIyAnJSWgFDYInY3cfm",
+      "captured_at": "2026-12-20T23:05:24.017980+00:00"
     },
     {
       "source": "Apartment Finder",
       "city": "Kirkland",
       "query_term": "arch",
       "status": "error",
-      "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Aapartmentfinder.com%2B%2522Kirkland%2522%2520arch%2520apartment&q=EgQ0pVXlGPu0oNkGIjDqGnvYZ6TOPXXaqJzdi4v33n8QDGyJMZBQtsvLf4zh7VPfjHbk5QkQWXkDJ1GPK9oyAnJSWgFDYI74i_bv",
-      "captured_at": "2026-12-20T18:12:12.275710+00:00"
+      "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Aapartmentfinder.com%2B%2522Kirkland%2522%2520arch%2520apartment&q=EgQ0pWc6GLW-odkGIjCu3B2GH3CvovDSAm-gvkpg5a0efMHBmn1B4xMYIvC9UeV8pC6On7QVBYqX8cclTLAyAnJSWgFDYLO0-bmj",
+      "captured_at": "2026-12-20T23:05:25.452075+00:00"
     },
     {
       "source": "Apartment Finder",
       "city": "Kirkland",
       "query_term": "income restricted",
       "status": "error",
-      "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Aapartmentfinder.com%2B%2522Kirkland%2522%2520income%2520restricted%2520apartment&q=EgQ0pVXlGP20oNkGIjCj9gvRTJsZrxkmWBCpPDz2RR3UgCAzhO7iqn63quXHb8tzVpyfa0LgaXrGE-iMUNg",
-      "captured_at": "2026-12-20T18:12:13.698276+00:00"
+      "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Aapartmentfinder.com%2B%2522Kirkland%2522%2520income%2520restricted%2520apartment&q=EgQ0pWc6GLa-odkGIjB5uAh6m9ELME0mgdV9qaXFGQyzQUtP4h2maSAmZ4l5vZYQ64pfdpufyNYCqs8F9Q0",
+      "captured_at": "2026-12-20T23:05:26.764994+00:00"
     },
     {
       "source": "Apartment Finder",
       "city": "Kirkland",
       "query_term": "affordable",
       "status": "error",
-      "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Aapartmentfinder.com%2B%2522Kirkland%2522%2520affordable%2520apartment&q=EgQ0pVXlGP60oNkGIjBYxhwKraZw-M6bsSx1mMKiNdjJEes2-Nt0A7wNAvG3tvBiI1m3OgYEpev5_s-UVf0yAnJSWgFDYM",
-      "captured_at": "2026-12-20T18:12:15.154516+00:00"
+      "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Aapartmentfinder.com%2B%2522Kirkland%2522%2520affordable%2520apartment&q=EgQ0pWc6GLe-odkGIjDH-eXMVl04m6kMY720cS4SPAb_CejCEy-quwt56uo1yVzmGbgeTyVQYOsz9Mo89o4yAnJSWgFDYP",
+      "captured_at": "2026-12-20T23:05:28.107759+00:00"
     },
     {
       "source": "Apartment Finder",
       "city": "Kirkland",
       "query_term": "moderate income",
       "status": "error",
-      "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Aapartmentfinder.com%2B%2522Kirkland%2522%2520moderate%2520income%2520apartment&q=EgQ0pVXlGIC1oNkGIjAXj1RZ6azqV8ObfLPJwlq7mDQpW5tkEp58g4FXGpaOkM4CR77hhsaG4A5TuEgGGPMyA",
-      "captured_at": "2026-12-20T18:12:16.440021+00:00"
+      "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Aapartmentfinder.com%2B%2522Kirkland%2522%2520moderate%2520income%2520apartment&q=EgQ0pWc6GLm-odkGIjDEOkmOj4JnDyiZ3f0B5msA1yb83AgyyYBmgU_tkRsYQ--T9tZPvduhZdQBD_D4evoyA",
+      "captured_at": "2026-12-20T23:05:29.585024+00:00"
     },
     {
       "source": "Apartment Finder",
       "city": "Woodinville",
       "query_term": "mfte",
       "status": "error",
-      "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Aapartmentfinder.com%2B%2522Woodinville%2522%2520mfte%2520apartment&q=EgQ0pVXlGIG1oNkGIjDkDsB7cVGVGw9jksO9aog1dsSgyXZgtqnlYKcwlo9whUgmpmXNu0c46tdcMSLwR6IyAnJSWgFDYKnkw",
-      "captured_at": "2026-12-20T18:12:17.718710+00:00"
+      "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Aapartmentfinder.com%2B%2522Woodinville%2522%2520mfte%2520apartment&q=EgQ0pWc6GLq-odkGIjCXHo1nWZpI2kP9cB9q3p0SlH74SnvqkOuiJE-8g5GJLPvFfaQVpXjK7XZbVlpBgEgyAnJSWgFDYKLhs",
+      "captured_at": "2026-12-20T23:05:30.835569+00:00"
     },
     {
       "source": "Apartment Finder",
       "city": "Woodinville",
       "query_term": "arch",
       "status": "error",
-      "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Aapartmentfinder.com%2B%2522Woodinville%2522%2520arch%2520apartment&q=EgQ0pVXlGIK1oNkGIjA7BYdnK06rMa37lWniUuIuN7fMiTS-YZpGVi35ulOhgEd22fE3hS4olrt4GZgp-0QyAnJSWgFDYKr8x",
-      "captured_at": "2026-12-20T18:12:19.222657+00:00"
+      "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Aapartmentfinder.com%2B%2522Woodinville%2522%2520arch%2520apartment&q=EgQ0pWc6GLu-odkGIjALDUnj1nGIO2a1vRYP1yXI3Lj3PKpDINy3b7CANqITTKnQr7LxpXwqRXJF-o1OEYcyAnJSWgFDYM-vt",
+      "captured_at": "2026-12-20T23:05:32.227555+00:00"
     },
     {
       "source": "Apartment Finder",
       "city": "Woodinville",
       "query_term": "income restricted",
       "status": "error",
-      "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Aapartmentfinder.com%2B%2522Woodinville%2522%2520income%2520restricted%2520apartment&q=EgQ0pVXlGIS1oNkGIjAIjEYWJSEkcOVXq9LIvn2KZKZO22u975EL3bdEAydwmvNONkAbBUgifkamLSIk",
-      "captured_at": "2026-12-20T18:12:20.767658+00:00"
+      "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Aapartmentfinder.com%2B%2522Woodinville%2522%2520income%2520restricted%2520apartment&q=EgQ0pWc6GL2-odkGIjD8G-yJ39Zw3g9cHTBkz2kPT5KGDDWMTvh_smqW1z6VZL5-2VpuVzUtkUJRoJzw",
+      "captured_at": "2026-12-20T23:05:33.651732+00:00"
     },
     {
       "source": "Apartment Finder",
       "city": "Woodinville",
       "query_term": "affordable",
       "status": "error",
-      "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Aapartmentfinder.com%2B%2522Woodinville%2522%2520affordable%2520apartment&q=EgQ0pVXlGIW1oNkGIjBCCnEzxZ3d7_gCZsv4Uuosy2bAH3poRTdgOqzcjSVXg5_cbyFM66aQlnf0cmyCJjoyAnJSWgF",
-      "captured_at": "2026-12-20T18:12:22.137904+00:00"
+      "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Aapartmentfinder.com%2B%2522Woodinville%2522%2520affordable%2520apartment&q=EgQ0pWc6GL6-odkGIjCQgU-kPqZXcYMg2I9rpufL2QzP1jD4U6CfH4JZI5FFh40IG_VJIGuNFSSFVwWr0GMyAnJSWgF",
+      "captured_at": "2026-12-20T23:05:35.168354+00:00"
     },
     {
       "source": "Apartment Finder",
       "city": "Woodinville",
       "query_term": "moderate income",
       "status": "error",
-      "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Aapartmentfinder.com%2B%2522Woodinville%2522%2520moderate%2520income%2520apartment&q=EgQ0pVXlGIe1oNkGIjAqm6aoM-jk4i3_9x4dt1HvWKCxg3uQo7Qr1zJYO7Kmo5KxKmeAL8qWgkOIFVPZYa",
-      "captured_at": "2026-12-20T18:12:23.451061+00:00"
+      "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Aapartmentfinder.com%2B%2522Woodinville%2522%2520moderate%2520income%2520apartment&q=EgQ0pWc6GMC-odkGIjAMx4L7YM-_bq60aL2V7lFpebbMFiq2rbsEVEJTvNQn4R-S4cp_7hFCSadmyYaMie",
+      "captured_at": "2026-12-20T23:05:36.459826+00:00"
     }
   ]
 }
